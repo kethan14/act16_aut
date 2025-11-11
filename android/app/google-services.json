@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073754921657",
+    "project_id": "mad-ica16-auth",
+    "storage_bucket": "mad-ica16-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073754921657:android:4b3bf5aa8cc21e2b621968",
+        "android_client_info": {
+          "package_name": "edu.gsu.mad.ica16"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAimQvQWH4tVbxAq2uvVDIHtgjdUyhpCfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
