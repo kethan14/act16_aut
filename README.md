@@ -1,16 +1,17 @@
-# mad_ica16_auth
+# MAD In-Class Activity 16 — Firebase Authentication (Flutter)
 
-A new Flutter project.
+**App:** mad_ica16_auth  
+**Package ID:** edu.gsu.mad.ica16
 
-## Getting Started
+## Features
+- Register & Sign-In with Email/Password
+- Profile shows current user email
+- Change Password (reset email)
+- Logout returns to Login (via AuthGate)
 
-This project is a starting point for a Flutter application.
+## Setup
+1. Firebase project created; Android app registered with `edu.gsu.mad.ica16`.
+2. `android/app/google-services.json` placed (package matches).
+3. `flutterfire configure` generated `lib/firebase_options.dart`.
+4. `flutter pub get` and `flutter run`.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
